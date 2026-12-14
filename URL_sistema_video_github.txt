@@ -1,0 +1,7 @@
+﻿EVENTOITCH - URL 
+
+http://4.228.48.1:8080/
+
+Repositorio público en GitHub: https://github.com/adanielce/TEMAS-SELECTOS-DE-PROGRAMACION
+
+video: https://www.youtube.com/watch?v=rEVIeNo1JrA
