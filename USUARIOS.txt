@@ -1,0 +1,31 @@
+﻿EVENTOITCH - USUARIOS Y CONTRASEÑAS DEL SISTEMA
+Alumno: Angel Daniel Canseco Escudero
+Materia: Temas Selectos de Programación - Proyecto final
+
+URL del sistema en la nube: http://4.228.48.1:8080/
+
+USUARIO               CONTRASEÑA        ROL
+--------------------  ----------------  -------------
+admin                 admin123          ADMINISTRADOR
+organizador           organizador123    ORGANIZADOR
+sofia.organizadora    itch2026          ORGANIZADOR
+luis.garcia           itch2026          ESTUDIANTE
+ana.lopez             itch2026          ESTUDIANTE
+carlos.mendoza        itch2026          ESTUDIANTE
+maria.hernandez       itch2026          ESTUDIANTE
+jorge.ruiz            itch2026          ESTUDIANTE
+docente.martinez      itch2026          DOCENTE
+invitado.perez        itch2026          INVITADO
+
+Qué probar con cada uno:
+- admin: usuarios y roles, categorías, espacios, participantes, calendario (y todo lo demás).
+- organizador / sofia.organizadora: eventos, agenda, inscripciones, lector QR, pase de lista,
+  alerta de clima, notificaciones, constancias y reportes.
+- luis.garcia: 100 % de asistencia en "Semana de la Ciencia y la Tecnología" (puede descargar constancia).
+- ana.lopez: 67 % en ese evento (no alcanza el 80 % para constancia).
+- maria.hernandez y jorge.ruiz: en lista de espera del "Taller de Programación Java" (cupo 3).
+- docente.martinez: consulta de asistencia de los alumnos.
+- invitado.perez: solicitudes de inscripción que aprueba el organizador.
+
+Base de datos (contenedor Docker): usuario root; contraseña = valor de DB_PASSWORD
+(por defecto eventoitch123, según docker-compose.yml).

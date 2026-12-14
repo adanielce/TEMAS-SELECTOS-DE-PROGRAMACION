@@ -1,0 +1,5 @@
+﻿EVENTOITCH - URL DEL SISTEMA EN LA NUBE (Microsoft Azure)
+
+http://4.228.48.1:8080/
+
+Repositorio público en GitHub: https://github.com/TU_USUARIO/eventoITCH   <- reemplazar por el enlace real
